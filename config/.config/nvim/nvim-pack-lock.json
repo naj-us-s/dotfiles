@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "hotpot.nvim": {
+      "rev": "445ab013c73f48b75cb634be963da8481a97a056",
+      "src": "https://github.com/rktjmp/hotpot.nvim"
+    }
+  }
+}
