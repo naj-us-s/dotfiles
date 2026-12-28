@@ -1,0 +1,15 @@
+local_inference = true
+
+[permissions]
+default = "ask"
+
+[permissions.tools]
+
+[permissions.rules]
+allow = []
+deny = []
+
+[hooks]
+session_start = []
+pre_tool_use = []
+post_tool_use = []
